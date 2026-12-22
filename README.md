@@ -1,0 +1,2 @@
+# Midrage
+App developer 
